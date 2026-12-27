@@ -1,0 +1,7 @@
+C:\Users\thevi\source\repos\BANK\BANK\bin\Debug\BANK.exe.config
+C:\Users\thevi\source\repos\BANK\BANK\bin\Debug\BANK.exe
+C:\Users\thevi\source\repos\BANK\BANK\bin\Debug\BANK.pdb
+C:\Users\thevi\source\repos\BANK\BANK\obj\Debug\BANK.csproj.AssemblyReference.cache
+C:\Users\thevi\source\repos\BANK\BANK\obj\Debug\BANK.csproj.CoreCompileInputs.cache
+C:\Users\thevi\source\repos\BANK\BANK\obj\Debug\BANK.exe
+C:\Users\thevi\source\repos\BANK\BANK\obj\Debug\BANK.pdb
